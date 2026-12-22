@@ -23,9 +23,6 @@ public struct ClaudeSubscription: SubscriptionSource {
             .sorted()
     }
 
-    /// Creates a second sign-in beside the usual one, which stays as it is.
-    public static let addAccountCommand = "CLAUDE_CONFIG_DIR=\"$HOME/.claude-2\" claude auth login"
-
     /// The email Claude Code says it is signed in with.
     private func account() async -> String? {
         guard let data = try? await Self.tool.run(["auth", "status"], extra: environment, timeout: 15) else { return nil }

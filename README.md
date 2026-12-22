@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/images/icon.png" width="112" alt=""></p>
 <h1 align="center">KeySpend</h1>
-<p align="center">See how much AI budget you have left, from the Mac menu bar.</p>
+<p align="center">See what's left on your AI subscriptions and API keys, from the Mac menu bar.</p>
 
 <p align="center">
   <img src="docs/images/panel-dark.png" width="340" alt="The KeySpend panel, listing what is left on three subscriptions and six API keys">
@@ -59,10 +59,6 @@ balances in one small panel, and tells you before you run out.
 | OpenRouter | Key limit and credit balance | An API key |
 | DeepSeek, Kimi, Vercel AI Gateway | Prepaid balance | An API key |
 
-"OpenAI-compatible" alone isn't enough for a gateway: that describes how you send
-prompts, and has no standard way to ask for a budget. KeySpend uses LiteLLM's own
-budget calls.
-
 The balance services were built from their published API documentation and
 haven't been tried with real accounts yet. If one shows something wrong, please
 [open an issue](https://github.com/vardhanak/KeySpend/issues).
@@ -73,18 +69,7 @@ The names, keys and numbers in these pictures are made up.
 
 <table>
 <tr>
-<td valign="top" align="center"><b>When something needs attention</b><br><br><img src="docs/images/warnings-dark.png" width="300" alt="Rows for a used-up limit, a key that is no longer valid and a server that can't be reached"></td>
 <td valign="top" align="center"><b>Settings: keys, subscriptions and alerts</b><br><br><img src="docs/images/settings-dark.png" width="300" alt="Settings with six API keys, three subscriptions and the alert choices"></td>
-</tr>
-<tr>
-<td valign="top" align="center"><b>Add a gateway key</b><br><br><img src="docs/images/add-gateway-dark.png" width="300" alt="The Add key page for a LiteLLM gateway, connected"></td>
-<td valign="top" align="center"><b>Add a key from another service</b><br><br><img src="docs/images/add-service-dark.png" width="300" alt="The Add key page for OpenRouter, connected"></td>
-</tr>
-<tr>
-<td valign="top" align="center"><b>Edit a key</b><br><br><img src="docs/images/edit-key-dark.png" width="300" alt="The edit page of a key, with its account budget and key limit"></td>
-<td valign="top" align="center"><b>A subscription's limits</b><br><br><img src="docs/images/subscription-dark.png" width="300" alt="A Claude subscription with its 5-hour and weekly limits"></td>
-</tr>
-<tr>
 <td valign="top" align="center"><b>First start</b><br><br><img src="docs/images/welcome-dark.png" width="300" alt="The welcome page, asking for a key or a subscription"></td>
 </tr>
 </table>

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1
+
+- Prepaid balances without a used amount now say that there is no limit or reset
+  date
+- Simpler Subscriptions section
+- Shorter README
+
 ## 0.1.0
 
 First version.

@@ -1405,6 +1405,13 @@ await t.equal("…and so does its alert",
                                   settings: AlertSettings(), sent: &monthlySent)?.body,
               "Key limit · $20 of $20 used · Resets monthly")
 
+await t.group("balance without a used amount")
+await t.equal("says that nothing is missing",
+              RowDetail.make(for: Provider(displayName: "Kimi", baseURL: "", adapter: .kimi, displayLevel: .key),
+                             state: .ready(UsageReading(constraints: [], currencyCode: "USD", fetchedAt: Date(),
+                                                        balance: Balance(amount: 49.5, currency: "USD"))))?.text,
+              "Prepaid balance · no limit or reset date")
+
 await t.group("keys other than sk-")
 await t.check("a Vercel key is removed", !Sanitizer.clean("bad key vck_AbCdEf123456").contains("AbCdEf"))
 await t.check("a bearer value is removed", !Sanitizer.clean("got Authorization: Bearer AbCdEf.123456").contains("AbCdEf"))

@@ -1,10 +1,10 @@
 cask "keyspend" do
-  version "0.1.0"
-  sha256 "d657ed133d9bc3ab17775fe34e8fc5d721a6d12272563d825a375497a4fa426c"
+  version "0.1.1"
+  sha256 "480af9ee8d2723165665516b609cae315f3a12283c9e1edda899ed9a91644a57"
 
   url "https://github.com/vardhanak/KeySpend/releases/download/v#{version}/KeySpend-#{version}.zip"
   name "KeySpend"
-  desc "Menu bar view of how much AI budget is left"
+  desc "Menu bar view of what is left on AI subscriptions and API keys"
   homepage "https://github.com/vardhanak/KeySpend"
 
   depends_on macos: :tahoe

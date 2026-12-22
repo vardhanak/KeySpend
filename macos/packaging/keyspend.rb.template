@@ -4,7 +4,7 @@ cask "keyspend" do
 
   url "{{URL}}"
   name "KeySpend"
-  desc "Menu bar view of how much AI budget is left"
+  desc "Menu bar view of what is left on AI subscriptions and API keys"
   homepage "{{HOMEPAGE}}"
 
   depends_on macos: :tahoe

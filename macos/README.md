@@ -41,6 +41,13 @@ the tools below. This is everything it touches:
   folders, to find other accounts;
 - for Codex, the rate limits reported by `codex app-server`.
 
+To track another Claude account, sign in to it once in Terminal. It then gets its
+own switch in Settings:
+
+```bash
+CLAUDE_CONFIG_DIR="$HOME/.claude-2" claude auth login
+```
+
 It never reads your Claude or Codex sign-in. Those tools contact their own
 services when asked.
 

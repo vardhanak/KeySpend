@@ -6,7 +6,6 @@ import KeySpendKit
 struct SubscriptionsSection: View {
     @Bindable var model: AppModel
     @State private var otherProfiles: [String] = []
-    @State private var copied = false
 
     /// Found on this Mac, plus any already tracked whose folder has gone.
     private var claudeProfiles: [String] {
@@ -28,18 +27,6 @@ struct SubscriptionsSection: View {
                 .font(.system(size: 10))
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
-            HStack(spacing: 6) {
-                Text("Another Claude account? Sign in from Terminal:")
-                    .foregroundStyle(.secondary)
-                Button(copied ? "Copied" : "Copy command") {
-                    NSPasteboard.general.clearContents()
-                    NSPasteboard.general.setString(ClaudeSubscription.addAccountCommand, forType: .string)
-                    copied = true
-                }
-                .buttonStyle(.borderless)
-                .help(ClaudeSubscription.addAccountCommand)
-            }
-            .font(.system(size: 10))
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 8)
@@ -50,7 +37,6 @@ struct SubscriptionsSection: View {
 
     private func findProfiles() {
         otherProfiles = ClaudeSubscription.otherProfiles()
-        copied = false
     }
 
     private func row(_ kind: AdapterKind, profile: String?) -> some View {

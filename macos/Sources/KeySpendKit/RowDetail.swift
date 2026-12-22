@@ -46,7 +46,8 @@ public struct RowDetail: Equatable, Sendable {
             // are on the key's detail screen.
             guard let binding = state.lastReading?.shown(provider.displayLevel), let limit = binding.limit else {
                 return state.lastReading?.balance.map {
-                    RowDetail(text: "Balance" + ($0.used.map { used in " · \(Formatting.dollars(used)) used so far" } ?? ""),
+                    RowDetail(text: $0.used.map { used in "Balance · \(Formatting.dollars(used)) used so far" }
+                                ?? "Prepaid balance · no limit or reset date",
                               showsIcon: false, isWarning: false)
                 }
             }
