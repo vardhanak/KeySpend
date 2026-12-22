@@ -1,0 +1,23 @@
+cask "keyspend" do
+  version "{{VERSION}}"
+  sha256 "{{SHA256}}"
+
+  url "{{URL}}"
+  name "KeySpend"
+  desc "Menu bar view of how much AI budget is left"
+  homepage "{{HOMEPAGE}}"
+
+  depends_on macos: :tahoe
+
+  app "KeySpend.app"
+
+  zap trash: [
+    "~/Library/Application Support/KeySpend",
+    "~/Library/Preferences/io.github.vardhanak.KeySpend.plist",
+  ]
+
+  caveats <<~EOS
+{{FIRST_OPEN}}    API keys are kept in your login Keychain. Uninstalling does not remove
+    them; delete them in Keychain Access (search "KeySpend").
+  EOS
+end

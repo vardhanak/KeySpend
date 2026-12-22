@@ -1,0 +1,44 @@
+# Build output
+.build/
+.swiftpm/
+dist/
+.tmp/
+.DS_Store
+*.xcuserdatad
+
+# Built apps, logs and crash reports: they can hold names and paths of this Mac
+*.app
+*.dSYM/
+*.zip
+*.dmg
+*.log
+*.ips
+
+# Local settings, never shared
+*.env
+.env.*
+.netrc
+.claude/
+.vscode/
+.idea/
+
+# Certificates and signing keys
+*.p12
+*.p8
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# Working notes, request collections and scripts that stay on this Mac
+CLAUDE.md
+docs/API.md
+docs/PARITY.md
+docs/bruno/
+*.bru
+macos/check-models.sh
+design/
+
+# Windows version: paused, not published
+windows/
